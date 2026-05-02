@@ -1,0 +1,11 @@
+{
+  "name": "chessup-chess-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser chess studio with custom chess logic, bot games, lessons, review tools, and ChessUp board workflows",
+  "type": "module",
+  "scripts": {
+    "serve": "node tools/server.mjs",
+    "test": "node --test --test-force-exit --test-reporter=spec tests/*.test.mjs"
+  }
+}
